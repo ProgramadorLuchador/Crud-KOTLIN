@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "38626511469",
+    "project_id": "proyecto-b50df",
+    "storage_bucket": "proyecto-b50df.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:38626511469:android:28e718f67315b1d07ccd64",
+        "android_client_info": {
+          "package_name": "com.example.crud_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApc3HXHhXd_yprgRJ7CLuCv3gu4LXeqKQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
